@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"> <!-- makes it fit a phone -->
+<title>Cab Alert</title>
+<link rel="stylesheet" href="/static/style.css">   <!-- colours and layout -->
+</head><body>
+<header>
+  <b>CAB ALERT</b>
+  <span id="train">-- km/h</span>
+  <span id="link" class="pill">LINK</span>        <!-- shows if data is arriving -->
+</header>
+<main id="panel" class="nolink">                   <!-- big box that changes colour -->
+  <div id="title">WAITING</div>                    <!-- ALL CLEAR / WATCH / WARNING / BRAKE NOW -->
+  <div id="dist">&mdash;</div>                     <!-- distance to elephant -->
+  <div id="sub"></div>                             <!-- extra details -->
+</main>
+<ul id="list"></ul>                                <!-- other elephants further away -->
+<footer>
+  <button id="start">START DUTY (enable sound)</button>
+  <button id="ack" hidden>ACKNOWLEDGE</button>
+</footer>
+<script src="/static/app.js"></script>             <!-- the behaviour -->
+</body></html>
